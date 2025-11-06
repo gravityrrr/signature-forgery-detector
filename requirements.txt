@@ -1,0 +1,10 @@
+# Core Deep Learning + Data
+tensorflow==2.20.0
+numpy
+scikit-learn
+opencv-python
+tqdm
+
+# (Optional but recommended)
+matplotlib      # for visualization (optional)
+pandas          # for handling any CSV-based datasets (optional)
